@@ -11,7 +11,12 @@ An airport↔hotel transfer dispatch system. Drivers run trips from a mobile app
 | <img src="docs/screens/app-todays-trips.jpg" width="220" alt="Driver home screen with tracking status and open trips"><br>Tracking status, work session and open trips | <img src="docs/screens/dashboard-live-map.jpg" width="520" alt="Live map with four vehicles and an open popup"><br>Live map: last signal, position age and active trip |
 | <img src="docs/screens/app-voucher-review.jpg" width="220" alt="Review screen with three fields filled from a voucher"><br>Voucher read by AI; the driver checks it before saving | <img src="docs/screens/dashboard-trips-today.jpg" width="520" alt="Trips list with a summary of today's counts"><br>Today's counts and the trips list |
 | <img src="docs/screens/app-two-stop-trip.jpg" width="220" alt="Trip with two passengers, one already delivered"><br>A two-stop trip, first passenger delivered | <img src="docs/screens/dashboard-trip-detail.jpg" width="520" alt="Trip detail with timeline and planned route"><br>Trip detail: timeline, delivery record, planned route |
-| <img src="docs/screens/app-trip-delivered.jpg" width="220" alt="Completed trip with distance to destination"><br>Delivered, with the distance to the destination | A 2.5-minute demo video is available on request. |
+| <img src="docs/screens/app-trip-delivered.jpg" width="220" alt="Completed trip with distance to destination"><br>Delivered, with the distance to the destination | Demo video: see below. |
+
+### Demo video
+[![RoadAI demo: voucher photo to live map](docs/demo/roadai-demo-preview.gif)](docs/demo/roadai-demo-2026-12.mp4)
+
+2.5 minutes, Turkish captions, made-up data. Click the preview to open the full video (MP4, about 1.8 MB).
 
 Map data © OpenStreetMap contributors.
 
